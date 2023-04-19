@@ -14,6 +14,9 @@ https://pagespeed.web.dev/analysis/https-www-bmw-nl-nl-index-html/av9bc2q2ji?for
 
 ## Lancia
 
+<img width="1324" alt="Schermafbeelding 2023-04-19 om 09 18 15" src="https://user-images.githubusercontent.com/89298385/232998093-52b98aac-addf-42f8-a449-d72e812a19d3.png">
+
+
 <img width="1324" alt="Schermafbeelding 2023-04-19 om 09 14 05" src="https://user-images.githubusercontent.com/89298385/232997419-3bb86709-a3dc-418c-afc7-a7715fb98569.png">
 
 
