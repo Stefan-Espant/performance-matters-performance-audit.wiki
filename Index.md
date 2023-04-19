@@ -5,6 +5,10 @@ Een van de sites die ik heb geanalyseerd is de website van het italiaanse autome
 
 ## Lancia
 
+Eerst kopieerde ik de url van lancia en kreeg een overzicht van alle gegevens in een.
+ 
+<img width="960" alt="Schermafbeelding 2023-04-19 om 23 41 56" src="https://user-images.githubusercontent.com/89298385/233206559-065f84f8-f470-4456-8382-e707be714b39.png">
+
 <img width="1324" alt="Schermafbeelding 2023-04-19 om 09 18 15" src="https://user-images.githubusercontent.com/89298385/232998093-52b98aac-addf-42f8-a449-d72e812a19d3.png">
 
 Voor het onderzoek zal ik inzoomen op vijf metrics om prestaties/performance van een website te optimaliseren:
@@ -57,6 +61,12 @@ De speed index van Lancia is 34,1 seconden.
 <img width="200" alt="Schermafbeelding 2023-04-19 om 23 34 36" src="https://user-images.githubusercontent.com/89298385/233205284-f2157534-4d3d-4b8a-87d3-6f6a27e39d1d.png">
 
 ### Total Blocking Time (TBT)
+
+De total blocking time is de laatste van de vijf metrics en somt alle tijd op tussen de eerste FCP en de tijd tot interactie. 
+Deze metric is de enige die milisecondes hanteert en voor een snelle website te zorgen is een maximale tijd van 200 miliseconden vereist.
+Totale som van vertraging is 3.880 miliseconden `==` 3,8 seconden.
+ 
+<img width="200" alt="Schermafbeelding 2023-04-19 om 23 40 08" src="https://user-images.githubusercontent.com/89298385/233206233-e12f1632-3cf8-4adb-9f45-d1d02dbb26f0.png">
 
 
 Bron website:
