@@ -32,10 +32,29 @@ Het zou zoals in het onderste voorbeeld zeker een minuut laad tijd kunnen versne
 
 ### Cumulative Layout Shift (CLS)
 
+CLS is een metric die de visuele stabilieit in de gaten houd tijdens het laden. Wanneer de pagina nog laadt bestaat de kans dat elementen eventueel kunnen verspringen. Hoe hoger de score, hoe instabieler de site is binnen de `viewport`. 
+Lancia heeft een score van 0.009 en is helemaal in orde. 
+
+<img width="200" alt="Schermafbeelding 2023-04-19 om 22 45 37" src="https://user-images.githubusercontent.com/89298385/233196007-e533076a-7c89-4506-8458-96b3ace6f09f.png">
 
 ### First Contentful Paint (FCP)
 
+FCP lijkt erg op LCP omdat ze allebei de tijd meten wanneer de inhoud is geladen. Het grootste verschil tussen deze metric is dat First Contentful Paint, zoals de naam al zegt, kijkt naar het eerste element dat geladen is. In de onderstaande filmrol is te zien dat dat de `background` is waarin de afbeelding word geladen. 
+
+<img width="960" alt="Schermafbeelding 2023-04-19 om 22 37 15" src="https://user-images.githubusercontent.com/89298385/233194227-247407ab-6d8e-4ab3-8c8a-5ae5a064af08.png">
+
+In de ideale wereld zou de FCP snelheid minder dan 1,8 seconden moeten zijn om goed te kunnen werken. Met een tijd van 4,4 seconden is er nog een hoop werk aan de winkel.
+
+<img width="200" alt="Schermafbeelding 2023-04-19 om 22 46 49" src="https://user-images.githubusercontent.com/89298385/233196324-90b220a9-2998-4dfe-a5b0-2a8142388c62.png">
+
 ### Speed Index (SI)
+
+De speed index, de naam zegt het al, meet de snelheid hoe snel content visueel getoond word tijdens het laden. 
+
+De tijd die maximaal gevraagd word is 3,4 seconden. Langer dan die 3,4 seconden betekent langere laadtijd en verminderde prestaties. 
+De speed index van Lancia is 34,1 seconden.
+
+<img width="200" alt="Schermafbeelding 2023-04-19 om 23 34 36" src="https://user-images.githubusercontent.com/89298385/233205284-f2157534-4d3d-4b8a-87d3-6f6a27e39d1d.png">
 
 ### Total Blocking Time (TBT)
 
