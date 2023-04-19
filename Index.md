@@ -19,7 +19,16 @@ Voor het onderzoek zal ik inzoomen op vijf metrics om prestaties/performance van
 
 <img width="200" alt="Schermafbeelding 2023-04-19 om 20 44 12" src="https://user-images.githubusercontent.com/89298385/233170557-a9d94ff4-32a9-4229-816d-4421c3f45342.png">
 
-Largest Content Paint houdt in dat 
+Largest Content Paint houdt in dat de belangrijke content van een site geladen is binnen het liefst 2,5 seconden. 
+Het laden laat Pagespeed Insights zien met een filmrol wanneer welk element is ingeladen.
+
+<img width="960" alt="Schermafbeelding 2023-04-19 om 22 37 15" src="https://user-images.githubusercontent.com/89298385/233194227-247407ab-6d8e-4ab3-8c8a-5ae5a064af08.png">
+
+Tevens geeft LCP een advies hoe de site nog beter geoptimaliseerd kan worden. 
+In dit geval is het het verminderen van niet gebruikte `css`, `javascript` en het verkleinen daarvan.
+Het zou zoals in het onderste voorbeeld zeker een minuut laad tijd kunnen versnellen.
+
+<img width="960" alt="Schermafbeelding 2023-04-19 om 22 39 44" src="https://user-images.githubusercontent.com/89298385/233194746-0462d626-23d9-4037-80e5-b51c2964c5bd.png">
 
 ### Cumulative Layout Shift (CLS)
 
