@@ -6,10 +6,10 @@ Een van de sites die ik heb geanalyseerd is de website van het italiaanse autome
 ## Lancia
 
 Eerst kopieerde ik de url van lancia en kreeg een overzicht van alle gegevens in een.
- 
-<img width="960" alt="Schermafbeelding 2023-04-19 om 23 41 56" src="https://user-images.githubusercontent.com/89298385/233206559-065f84f8-f470-4456-8382-e707be714b39.png">
 
 <img width="1324" alt="Schermafbeelding 2023-04-19 om 09 18 15" src="https://user-images.githubusercontent.com/89298385/232998093-52b98aac-addf-42f8-a449-d72e812a19d3.png">
+
+<img width="960" alt="Schermafbeelding 2023-04-19 om 23 41 56" src="https://user-images.githubusercontent.com/89298385/233206559-065f84f8-f470-4456-8382-e707be714b39.png">
 
 Voor het onderzoek zal ik inzoomen op vijf metrics om prestaties/performance van een website te optimaliseren:
 
