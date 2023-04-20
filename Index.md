@@ -1,7 +1,6 @@
 # Performance Audit
-**Voor het onderzoeken van prestaties van websites heb ik verschillende sites geanalyseerd op performance.
-Om deze sites te optimaliseren zoom ik in op diverse metrics en adviezen hoe deze websites sneller en ook toegankelijker worden.**
-Een van de sites die ik heb geanalyseerd is de website van het italiaanse automerk Lancia.
+**Voor het onderzoeken van prestaties heb ik de website van Lancia geanalyseerd.
+Om deze site te optimaliseren zoom ik in op diverse metrics en adviezen hoe deze websites sneller en ook toegankelijker worden.**
 
 ## Lancia
 
