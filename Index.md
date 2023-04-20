@@ -8,9 +8,11 @@ Eerst kopieerde ik de url van lancia en kreeg een overzicht van alle gegevens in
 
 <img width="1324" alt="Schermafbeelding 2023-04-19 om 09 18 15" src="https://user-images.githubusercontent.com/89298385/232998093-52b98aac-addf-42f8-a449-d72e812a19d3.png">
 
+Uit de analyse kreeg ik vijf categorieen waarop de website verbetert kan worden op het gebied van performance.
+
 <img width="960" alt="Schermafbeelding 2023-04-19 om 23 41 56" src="https://user-images.githubusercontent.com/89298385/233206559-065f84f8-f470-4456-8382-e707be714b39.png">
 
-Voor het onderzoek zal ik inzoomen op vijf metrics om prestaties/performance van een website te optimaliseren:
+Voor het onderzoek zal ik inzoomen op deze vijf metrics om prestaties/performance van een website te optimaliseren:
 
  * Largest Contentful Paint (LCP)
  * Cumulative Layout Shift (CLS)
