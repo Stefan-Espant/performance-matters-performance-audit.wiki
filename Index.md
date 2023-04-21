@@ -47,6 +47,7 @@ Lancia heeft een score van 0.009 en is helemaal in orde.
 <img width="200" alt="Schermafbeelding 2023-04-19 om 22 45 37" src="https://user-images.githubusercontent.com/89298385/233196007-e533076a-7c89-4506-8458-96b3ace6f09f.png">
 
 **Potentiele oplossing**
+
 Perfect is het nog niet. Wat nog een mogelijkheid biedt is het meegeven van een `width` en een `height` in de `html`. Ook het bestandsformaat van .png naar .webp kan al veel data besparen. WebP is speciaal door Google ontwikkelt om het web te kunnen voorzien van lage bestandsformaten om het zo voor trage netwerken snel te houden.
 
 <img width="960" alt="Schermafbeelding 2023-04-21 om 11 09 00" src="https://user-images.githubusercontent.com/89298385/233596051-79a40db3-8214-4e44-8391-97db4687e139.png">
