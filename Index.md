@@ -33,7 +33,11 @@ Tevens geeft LCP een advies hoe de site nog beter geoptimaliseerd kan worden.
 In dit geval is het het verminderen van niet gebruikte `css`, `javascript` en het verkleinen daarvan.
 Het zou zoals in het onderste voorbeeld zeker een minuut laad tijd kunnen versnellen.
 
-<img width="960" alt="Schermafbeelding 2023-04-19 om 22 39 44" src="https://user-images.githubusercontent.com/89298385/233194746-0462d626-23d9-4037-80e5-b51c2964c5bd.png">
+**Oplossing**
+
+Om de LCP te optimaliseren is het niet gebruiken van Javascript een oplossing. Dit kan al een minuut van de laadtijd besparen. In de diagnose zag ik veel Javascript van derden partijen. Ook CSS verwijderen als het geen functie heeft, kan al een wereld van verschil maken.
+
+<img width="960" alt="Schermafbeelding 2023-04-21 om 11 01 57" src="https://user-images.githubusercontent.com/89298385/233594298-a57f6c92-2682-4b40-99ff-ff23eae1a4af.png">
 
 ### Cumulative Layout Shift (CLS)
 
@@ -42,6 +46,11 @@ Lancia heeft een score van 0.009 en is helemaal in orde.
 
 <img width="200" alt="Schermafbeelding 2023-04-19 om 22 45 37" src="https://user-images.githubusercontent.com/89298385/233196007-e533076a-7c89-4506-8458-96b3ace6f09f.png">
 
+**Potentiele oplossing**
+Perfect is het nog niet. Wat nog een mogelijkheid biedt is het meegeven van een `width` en een `height` in de `html`. Ook het bestandsformaat van .png naar .webp kan al veel data besparen. WebP is speciaal door Google ontwikkelt om het web te kunnen voorzien van lage bestandsformaten om het zo voor trage netwerken snel te houden.
+
+<img width="960" alt="Schermafbeelding 2023-04-21 om 11 09 00" src="https://user-images.githubusercontent.com/89298385/233596051-79a40db3-8214-4e44-8391-97db4687e139.png">
+
 ### First Contentful Paint (FCP)
 
 FCP lijkt erg op LCP omdat ze allebei de tijd meten wanneer de inhoud is geladen. Het grootste verschil tussen deze metric is dat First Contentful Paint, zoals de naam al zegt, kijkt naar het eerste element dat geladen is. In de onderstaande filmrol is te zien dat dat de `background` is waarin de afbeelding word geladen. 
@@ -49,6 +58,17 @@ FCP lijkt erg op LCP omdat ze allebei de tijd meten wanneer de inhoud is geladen
 <img width="960" alt="Schermafbeelding 2023-04-19 om 22 37 15" src="https://user-images.githubusercontent.com/89298385/233194227-247407ab-6d8e-4ab3-8c8a-5ae5a064af08.png">
 
 In de ideale wereld zou de FCP snelheid minder dan 1,8 seconden moeten zijn om goed te kunnen werken. Met een tijd van 4,4 seconden is er nog een hoop werk aan de winkel.
+
+**Oplossing:**
+
+Mogelijke verbeteringen zijn bijvoorbeeld het weghalen van ongebruikte css. 
+Vaak geeft de browser aan welke css-sheet geen functie heeft en in html is het mogelijk om meteen de `link` weg te halen uit de `head`.
+Bij Javascript zou verkleining een mogelijkheid kunnen zijn om de site te optimaliseren. Een voorbeeld van een Javascript compressie tool is Terser.
+
+https://terser.org 
+
+<img width="960" alt="Schermafbeelding 2023-04-21 om 10 55 18" src="https://user-images.githubusercontent.com/89298385/233592524-04b9be78-9fa7-4cfb-8f27-15dcdd3b4f5e.png">
+
 
 <img width="200" alt="Schermafbeelding 2023-04-19 om 22 46 49" src="https://user-images.githubusercontent.com/89298385/233196324-90b220a9-2998-4dfe-a5b0-2a8142388c62.png">
 
